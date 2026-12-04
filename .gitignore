@@ -1,0 +1,6 @@
+# compile output
+*.elf
+*.hex
+*.o
+tools/harness
+tools/h_*
