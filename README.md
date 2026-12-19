@@ -35,11 +35,13 @@ The fixed code is the original with one line changed:
 ```
 
 ## Parts
-- Arduino Uno + USB cable
-- HC-SR04 ultrasonic sensor
-- A servo motor (like an SG90)
-- A breadboard and about 9 jumper wires
+- Arduino Uno + USB cable: [Arduino Uno Rev3 ↗](https://store-usa.arduino.cc/products/arduino-uno-rev3)
+- HC-SR04 ultrasonic sensor: [HC-SR04 ↗](https://www.amazon.com/s?k=HC-SR04+ultrasonic+sensor)
+- A servo motor (like an SG90): [SG90 servo ↗](https://www.amazon.com/s?k=SG90+micro+servo)
+- A breadboard and about 9 jumper wires: [Breadboard ↗](https://www.amazon.com/s?k=830+point+solderless+breadboard) · [Jumper wires ↗](https://www.amazon.com/s?k=jumper+wires+male+to+male)
 - Cardboard, and tape or hot glue (hot glue with an adult)
+
+*Links: the official page for Raspberry Pi, Arduino and Adafruit parts. The small modules are made by lots of brands, so those links are a store search: any brand with the same part number works.*
 
 ## Wiring
 ![The wiring](images/wiring.svg)
