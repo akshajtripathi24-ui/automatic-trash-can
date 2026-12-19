@@ -43,6 +43,13 @@ The fixed code is the original with one line changed:
 
 *Links: the official page for Raspberry Pi, Arduino and Adafruit parts. The small modules are made by lots of brands, so those links are a store search: any brand with the same part number works.*
 
+### 🧰 Or buy it as a kit
+- [ELEGOO UNO R3 Most Complete Starter Kit ↗](https://www.amazon.com/dp/B01CZTLHGE): an Uno-compatible board, breadboards, jumper wires, LEDs, resistors, buttons, an ultrasonic sensor, a servo, a PIR sensor, a joystick, a keypad, buzzers, a relay, photoresistors and a breadboard power module, and more.
+
+**Still to get on top of the kit:** some cardboard, and tape or hot glue.
+
+*Kits change what's inside from time to time, so check the listing before you buy.*
+
 ## Wiring
 ![The wiring](images/wiring.svg)
 
