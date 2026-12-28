@@ -36,12 +36,12 @@ The fixed code is the original with one line changed:
 
 ## Parts
 - Arduino Uno + USB cable: [Arduino Uno Rev3 ↗](https://store-usa.arduino.cc/products/arduino-uno-rev3)
-- HC-SR04 ultrasonic sensor: [HC-SR04 ↗](https://www.amazon.com/s?k=HC-SR04+ultrasonic+sensor)
-- A servo motor (like an SG90): [SG90 servo ↗](https://www.amazon.com/s?k=SG90+micro+servo)
-- A breadboard and about 9 jumper wires: [Breadboard ↗](https://www.amazon.com/s?k=830+point+solderless+breadboard) · [Jumper wires ↗](https://www.amazon.com/s?k=jumper+wires+male+to+male)
+- HC-SR04 ultrasonic sensor: [HC-SR04 ↗](https://www.amazon.com/dp/B01COSN7O6)
+- A servo motor (like an SG90): [SG90 servo ↗](https://www.amazon.com/dp/B07MLR1498)
+- A breadboard and about 9 jumper wires: [Breadboard ↗](https://www.amazon.com/dp/B01EV6LJ7G) · [Jumper wires ↗](https://www.amazon.com/dp/B01EV70C78)
 - Cardboard, and tape or hot glue (hot glue with an adult)
 
-*Links: the official page for Raspberry Pi, Arduino and Adafruit parts. The small modules are made by lots of brands, so those links are a store search: any brand with the same part number works.*
+*Links: the official page for Raspberry Pi, Arduino and Adafruit parts. Every other link goes to one specific product that I checked. All of them are solder-free: the modules come with their pins already soldered on, and everything plugs in. Another brand with the same part number works too.*
 
 ### 🧰 Or buy it as a kit
 - [ELEGOO UNO R3 Most Complete Starter Kit ↗](https://www.amazon.com/dp/B01CZTLHGE): an Uno-compatible board, breadboards, jumper wires, LEDs, resistors, buttons, an ultrasonic sensor, a servo, a PIR sensor, a joystick, a keypad, buzzers, a relay, photoresistors and a breadboard power module, and more.
